@@ -1,0 +1,18 @@
+======================================================================
+5-Fold Cross-Validation Summary Report
+======================================================================
+
+TEST SET PERFORMANCE
+----------------------------------------------------------------------
+R² Score: 0.9549 ± 0.0025
+MAE: 0.7135°C ± 0.0250°C
+RMSE: 0.9864°C ± 0.0378°C
+
+MODEL CONFIGURATION
+----------------------------------------------------------------------
+Model Type: Random Forest (Hybrid Physics-Informed)
+Features: YEAR, DOY, RH2M, PRECTOTCORR
+Target: T2M (Temperature)
+Data Period: 2000-2026
+Total Samples: 9619
+Cross-Validation Folds: 5
